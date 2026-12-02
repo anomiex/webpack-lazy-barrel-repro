@@ -10,7 +10,7 @@ In our CI builds, we see the effects of the bug very intermittently. This repo i
 
 1. Run `npm install`.
 2. Run `npm run build`. Save the `dist/main.js` output.
-3. Run `npm run build`:delayed. Save the `dist/main.js` output.
+3. Run `npm run build:delayed`. Save the `dist/main.js` output.
 4. Compare the output from the two builds.
 
 ## Expected behavior
